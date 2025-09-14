@@ -1,0 +1,3 @@
+
+
+hello world you see the node.js is a backend language and it is an open source js runtime that executes the js code outside the web browser.

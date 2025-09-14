@@ -1,0 +1,1 @@
+welcome rudra singh! this is a fs module you here to learn about fs module in node js.
